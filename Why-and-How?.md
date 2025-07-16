@@ -25,6 +25,7 @@
   * Dependency injection
   * HostBuilder
   * `IConfiguration`/Options pattern
+* Don't alienate people used to existing build systems (Azure Pipelines, GitHub Actions, etc.)
 * Provide a flexible, unopinionated library that can be customised.
 * Allow pipelines to be tested using traditional software testing methods (unit testing, mocking, etc.).
 * Allow pipeline steps to be reused/recomposed through loose coupling.
